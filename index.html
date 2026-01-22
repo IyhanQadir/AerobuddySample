@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aerobuddy - Coming Soon</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Arial', sans-serif;
+    }
+
+    body {
+      color: #fff;
+      background-color: #000;
+    }
+
+    /* Hero Section */
+    .hero {
+      min-height: 90vh;
+      background: url('https://images.unsplash.com/photo-1483375801503-374c5f660610?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+      position: relative;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(0,0,0,0.6);
+      z-index: 1;
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 700px;
+      animation: fadeInUp 1s ease forwards;
+      opacity: 0;
+    }
+
+    .hero-content h1 {
+      font-size: 3rem;
+      margin-bottom: 20px;
+    }
+
+    .hero-content p {
+      font-size: 1.3rem;
+      line-height: 1.5;
+    }
+
+    /* Features Section */
+    .features {
+      padding: 60px 20px;
+      background-color: #111;
+      text-align: center;
+    }
+
+    .features h2 {
+      font-size: 2.2rem;
+      margin-bottom: 40px;
+      position: relative;
+    }
+
+    .features h2::after {
+      content: "";
+      width: 60px;
+      height: 3px;
+      background: #00bfff;
+      display: block;
+      margin: 10px auto 0;
+      border-radius: 2px;
+    }
+
+    .feature-cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .feature-card {
+      background-color: #222;
+      padding: 25px;
+      border-radius: 10px;
+      width: 250px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      animation: fadeInUp 1s ease forwards;
+      opacity: 0;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(0, 191, 255, 0.4);
+    }
+
+    .feature-card i {
+      font-size: 2.5rem;
+      color: #00bfff;
+      margin-bottom: 15px;
+    }
+
+    .feature-card h3 {
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .feature-card p {
+      font-size: 1rem;
+      line-height: 1.4;
+    }
+
+    /* Contact Section */
+    .contact {
+      padding: 50px 20px;
+      background: url('https://images.unsplash.com/photo-1517429128955-67ff5c1e29da?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat center center/cover;
+      position: relative;
+      text-align: center;
+    }
+
+    .contact::before {
+      content: "";
+      position: absolute;
+      top:0; left:0;
+      width:100%; height:100%;
+      background-color: rgba(0,0,0,0.7);
+      z-index:1;
+    }
+
+    .contact-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+      margin: 0 auto;
+      animation: fadeInUp 1s ease forwards;
+      opacity: 0;
+    }
+
+    .contact-content h2 {
+      font-size: 2rem;
+      margin-bottom: 25px;
+    }
+
+    .contact-content p, .contact-content a {
+      font-size: 1.1rem;
+      margin: 8px 0;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .contact-content a:hover {
+      color: #00bfff;
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px 10px;
+      background-color: #111;
+      font-size: 0.9rem;
+    }
+
+    /* Animations */
+    @keyframes fadeInUp {
+      0% { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      .hero-content h1 {
+        font-size: 2.2rem;
+      }
+      .hero-content p {
+        font-size: 1rem;
+      }
+      .feature-card {
+        width: 90%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <div class="hero">
+    <div class="hero-content">
+      <h1>Aerobuddy - Coming Soon</h1>
+      <p>Your gateway to the world of aviation. Explore breathtaking aerial views, latest industry news, and exclusive behind-the-scenes content from the flight world.</p>
+    </div>
+  </div>
+
+  <!-- Features Section -->
+  <div class="features">
+    <h2>What You Can Expect</h2>
+    <div class="feature-cards">
+      <div class="feature-card">
+        <i class="fas fa-plane"></i>
+        <h3>Stunning Aerial Views</h3>
+        <p>Explore breathtaking landscapes and cityscapes from above through high-quality photography.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-newspaper"></i>
+        <h3>Latest Industry News</h3>
+        <p>Stay updated with the latest trends, innovations, and developments in the aviation world.</p>
+      </div>
+      <div class="feature-card">
+        <i class="fas fa-camera"></i>
+        <h3>Behind the Scenes</h3>
+        <p>Get exclusive content from pilots, aircraft, and airports, giving you a closer look at flight operations.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <div class="contact">
+    <div class="contact-content">
+      <h2>Contact Us</h2>
+      <p>Email: <a href="mailto:connect@studiencollege.com">connect@studiencollege.com</a></p>
+      <p>Phone: <a href="tel:+919433333888">+91 94333 33888</a></p>
+      <p>For more information, visit: 
+        <a href="https://visabuddy.co.in" target="_blank">visabuddy.co.in</a> | 
+        <a href="https://studiencollege.asia" target="_blank">studiencollege.asia</a>
+      </p>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    &copy; 2025 Aerobuddy. All rights reserved.
+  </footer>
+
+</body>
+</html>
